@@ -1,0 +1,9 @@
+# Xcode
+
+*.xcuserdatad
+*.xcworkspace
+*.xcuserdata
+DerivedData/
+
+# CocoaPods
+Pods/
